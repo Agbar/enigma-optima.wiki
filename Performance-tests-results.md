@@ -12,6 +12,10 @@
 
 For every test processor was configured to use Performance governor (power plan on Windows). Turbo Boost was disabled if applicable.
 
+## Results
+
+Tables below show CPU time measured (in contrast to wall-clock time). It is a sum of system and user time.
+
 ### "All threads" test results
 
 In this test one enigma process is created for every processor thread. Most importantly it exercises Hyper Threading performance.
