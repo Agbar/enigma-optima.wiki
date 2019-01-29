@@ -27,17 +27,35 @@ In this test one enigma process is created for every processor thread. Most impo
 | i7-6770HQ | x64     |              |   88.7 |   84.7 |
 | i7-6770HQ | x86     |              |        |   87.0 |
 
-All results are given in seconds.
+Results are given in seconds.
+
+#### Percent difference to previous version
+| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|-----------|---------|-------------:|-------:|-------:|
+| i5-580M   | x64     |     Base     | -23.2% |   0.3% |
+| i5-580M   | x86     |     Base     | -31.1% |  -5.2% |
+| i7-6770HQ | x64     |       -      |   Base |  -4.4% |
+
+A negative value means improvement.
 
 ### "Single thread" test results
 
 In this test only single enigma process runs at the time.
 
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
-|-----------|---------|--------------|--------|--------|
+|-----------|---------|-------------:|-------:|-------:|
 | i5-580M   | x64     | 91.9         | 75.7   | 76.2   |
 | i5-580M   | x86     | 107.2        | 78.2   | 77.4   |
 | i7-6770HQ | x64     |              | 55.3   | 54.2   |
 | i7-6770HQ | x86     |              |        | 56.2   |
 
-All results are given in seconds.
+Results are given in seconds.
+
+#### Percent difference to previous version
+| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|-----------|---------|-------------:|-------:|-------:|
+| i5-580M   | x64     |         Base | -17.6% |   0.6% |
+| i5-580M   | x86     |         Base | -27.0% |  -1.1% |
+| i7-6770HQ | x64     |         Base |   #N/A |  -2.0% |
+
+A negative value means improvement.
