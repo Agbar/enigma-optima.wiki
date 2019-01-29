@@ -1,0 +1,39 @@
+
+### Tested hardware & OS
+
+| Make  | CPU model | Hz   | uArch    | Core        | #Cores | #Threads | OS      |
+|-------|-----------|------|----------|-------------|--------|----------|---------|
+| Intel | i7-6770HQ | 2600 | Skylake  | Skylake-H   | 4      | 8        | Linux   |
+| Intel | i5-580M   | 2645 | Westmere | Arrandale   | 2      | 4        | Windows |
+| AMD   | A4-5000   | 1497 | Jaguar   | Kabini      | 4      | 4        | Windows |
+| Intel | T4300     | 2095 | Core     | Penryn-3m   | 2      | 2        | Linux   |
+| Intel | N270      | 1600 | Bonnell  | Dimondville | 1      | 2        | Linux   |
+| Intel | U7600     | 1200 | Core     | Merom       | 2      | 2        | Linux   |
+
+For every test processor was configured to use Performance governor (power plan on Windows). Turbo Boost was disabled if applicable.
+
+### "All threads" test results
+
+In this test one enigma process is created for every processor thread. Most importantly it exercises Hyper Threading performance.
+
+| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|-----------|---------|-------------:|-------:|-------:|
+| i5-580M   | x64     |        169.6 |  130.3 |  130.6 |
+| i5-580M   | x86     |        199.3 |  137.3 |  130.2 |
+| i7-6770HQ | x64     |              |   88.7 |   84.7 |
+| i7-6770HQ | x86     |              |        |   87.0 |
+
+All results are given in seconds.
+
+### "Single thread" test results
+
+In this test only single enigma process runs at the time.
+
+| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|-----------|---------|--------------|--------|--------|
+| i5-580M   | x64     | 91.9         | 75.7   | 76.2   |
+| i5-580M   | x86     | 107.2        | 78.2   | 77.4   |
+| i7-6770HQ | x64     |              | 55.3   | 54.2   |
+| i7-6770HQ | x86     |              |        | 56.2   |
+
+All results are given in seconds.
