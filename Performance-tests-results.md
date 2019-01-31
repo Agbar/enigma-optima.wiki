@@ -1,9 +1,10 @@
 
-### Tested hardware & OS
+## Tested hardware & OS
 
 | Make  | CPU model | Hz   | uArch    | Core        | #Cores | #Threads | OS      |
-|-------|-----------|------|----------|-------------|--------|----------|---------|
-| Intel | i7-6770HQ | 2600 | Skylake  | Skylake-H   | 4      | 8        | Linux   |
+|-------|-----------|------|----------|-------------|-------:|---------:|---------|
+| Intel | i7-6770HQ | 2600 | Skylake  | Skylake-H   |      4 |        8 | Linux   |
+| Intel | i7-4810MQ | 2800 | Haswell  | Haswell     |      4 |        8 | Linux   |
 | Intel | i5-580M   | 2645 | Westmere | Arrandale   | 2      | 4        | Windows |
 | AMD   | A4-5000   | 1497 | Jaguar   | Kabini      | 4      | 4        | Windows |
 | Intel | T4300     | 2095 | Core     | Penryn-3m   | 2      | 2        | Linux   |
