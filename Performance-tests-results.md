@@ -4,7 +4,7 @@
 | Make  | CPU model | Hz   | uArch    | Core        | #Cores | #Threads | OS      |
 |-------|-----------|------|----------|-------------|-------:|---------:|---------|
 | Intel | i7-6770HQ | 2600 | Skylake  | Skylake-H   |      4 |        8 | Linux   |
-| Intel | i7-4810MQ | 2800 | Haswell  | Haswell     |      4 |        8 | Linux   |
+| Intel | i7-4810MQ | 2793 | Haswell  | Haswell     |      4 |        8 | Linux   |
 | Intel | i5-580M   | 2645 | Westmere | Arrandale   | 2      | 4        | Windows |
 | AMD   | A4-5000   | 1497 | Jaguar   | Kabini      | 4      | 4        | Windows |
 | Intel | T4300     | 2095 | Core     | Penryn-3m   | 2      | 2        | Linux   |
@@ -43,6 +43,17 @@ Results are given in seconds.
 
 A negative value means improvement.
 
+#### Normalized to 1 GHz
+
+| uArch    | Core      | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|----------|-----------|---------|-------------:|-------:|-------:|
+| Westmere | Arrandale | x64     |        448.7 |  344.5 |  345.5 |
+| Westmere | Arrandale | x86     |        527.2 |  363.2 |  344.3 |
+| Jaguar   | Kabini    | x64     |        370.3 |  318.8 |  286.0 |
+| Jaguar   | Kabini    | x86     |        376.4 |  331.4 |  309.3 |
+| Skylake  | Skylake-H | x64     |              |  230.5 |  220.3 |
+| Skylake  | Skylake-H | x86     |              |        |  226.1 |
+
 ### "Single thread" test results
 
 In this test only single enigma process runs at the time.
@@ -68,3 +79,14 @@ Results are given in seconds.
 | i7-6770HQ | x64     |              |   Base |  -2.0% |
 
 A negative value means improvement.
+
+#### Normalized to 1 GHz
+
+| uArch    | Core      | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|----------|-----------|---------|-------------:|-------:|-------:|
+| Jaguar   | Kabini    | x64     |        368.0 |  317.5 |  284.9 |
+| Jaguar   | Kabini    | x86     |        374.3 |  329.9 |  308.3 |
+| Westmere | Arrandale | x64     |        242.9 |  200.2 |  201.4 |
+| Westmere | Arrandale | x86     |        283.5 |  206.9 |  204.7 |
+| Skylake  | Skylake-H | x64     |              |  143.8 |  141.0 |
+| Skylake  | Skylake-H | x86     |              |        |  146.1 |
