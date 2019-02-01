@@ -1,5 +1,5 @@
 
-## Tested hardware & OS
+# Tested hardware & OS
 
 | Make  | CPU model | Hz   | uArch    | Core        | #Cores | #Threads | OS      |
 |-------|-----------|------|----------|-------------|-------:|---------:|---------|
@@ -13,15 +13,15 @@
 
 For every test processor was configured to use Performance governor (power plan on Windows). Turbo Boost was disabled if applicable.
 
-## Results
+# Results
 
 Tables below show CPU time measured (in contrast to wall-clock time). It is a sum of system and user time.
 
-### "All threads" test results
+## "All threads" test results
 
 In this test one enigma process is created for every processor thread. Most importantly it exercises Hyper Threading performance.
 
-#### Percent difference to previous version
+### Percent difference to previous version
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |-----------|---------|-------------:|-------:|-------:|
 | A4-5000   | x64     |         Base | -13.9% | -10.3% |
@@ -34,7 +34,7 @@ In this test one enigma process is created for every processor thread. Most impo
 
 A negative value means improvement.
 
-#### Measured CPU times
+### Measured CPU times
 
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |-----------|---------|-------------:|-------:|-------:|
@@ -51,7 +51,7 @@ A negative value means improvement.
 
 Results are given in seconds.
 
-#### Normalized to 1 GHz
+### Normalized to 1 GHz
 
 | uArch    | Core      | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |----------|-----------|---------|-------------:|-------:|-------:|
@@ -67,11 +67,11 @@ Results are given in seconds.
 | Skylake  | Skylake-H | x86     |              |        |  226.1 |
 
 
-### "Single thread" test results
+## "Single thread" test results
 
 In this test only single enigma process runs at the time.
 
-#### Percent difference to previous version
+### Percent difference to previous version
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |-----------|---------|-------------:|-------:|-------:|
 | A4-5000   | x64     |         Base | -13.7% | -10.3% |
@@ -84,7 +84,7 @@ In this test only single enigma process runs at the time.
 
 A negative value means improvement.
 
-#### Measured CPU times
+### Measured CPU times
 
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |-----------|---------|-------------:|-------:|-------:|
@@ -101,9 +101,7 @@ A negative value means improvement.
 
 Results are given in seconds.
 
-
-
-#### Normalized to 1 GHz
+### Normalized to 1 GHz
 
 | uArch    | Core      | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |----------|-----------|---------|-------------:|-------:|-------:|
