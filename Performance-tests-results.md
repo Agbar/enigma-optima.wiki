@@ -21,6 +21,21 @@ Tables below show CPU time measured (in contrast to wall-clock time). It is a su
 
 In this test one enigma process is created for every processor thread. Most importantly it exercises Hyper Threading performance.
 
+#### Percent difference to previous version
+| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|-----------|---------|-------------:|-------:|-------:|
+| A4-5000   | x64     |         Base | -13.9% | -10.3% |
+| A4-5000   | x86     |         Base | -12.0% |  -6.7% |
+| T4300     | x64     |              | Base   |   2.9% |
+| i5-580M   | x64     |     Base     | -23.2% |   0.3% |
+| i5-580M   | x86     |     Base     | -31.1% |  -5.2% |
+| i7-6770HQ | x64     |              |   Base |  -4.4% |
+| i7-4810MQ | x64     |              |   Base |  -2.1% |
+
+A negative value means improvement.
+
+#### Measured CPU times
+
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |-----------|---------|-------------:|-------:|-------:|
 | A4-5000   | x64     |        247.4 |  213.0 |  191.0 |
@@ -35,19 +50,6 @@ In this test one enigma process is created for every processor thread. Most impo
 | i7-6770HQ | x86     |              |        |   87.0 |
 
 Results are given in seconds.
-
-#### Percent difference to previous version
-| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
-|-----------|---------|-------------:|-------:|-------:|
-| A4-5000   | x64     |         Base | -13.9% | -10.3% |
-| A4-5000   | x86     |         Base | -12.0% |  -6.7% |
-| T4300     | x64     |              | Base   |   2.9% |
-| i5-580M   | x64     |     Base     | -23.2% |   0.3% |
-| i5-580M   | x86     |     Base     | -31.1% |  -5.2% |
-| i7-6770HQ | x64     |              |   Base |  -4.4% |
-| i7-4810MQ | x64     |              |   Base |  -2.1% |
-
-A negative value means improvement.
 
 #### Normalized to 1 GHz
 
@@ -69,6 +71,21 @@ A negative value means improvement.
 
 In this test only single enigma process runs at the time.
 
+#### Percent difference to previous version
+| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
+|-----------|---------|-------------:|-------:|-------:|
+| A4-5000   | x64     |         Base | -13.7% | -10.3% |
+| A4-5000   | x86     |         Base | -11.9% |  -6.6% |
+| T4300     | x64     |              |   Base |   0.4% |
+| i5-580M   | x64     |         Base | -17.6% |   0.6% |
+| i5-580M   | x86     |         Base | -27.0% |  -1.1% |
+| i7-4810MQ | x64     |              |   Base |   1.3% |
+| i7-6770HQ | x64     |              |   Base |  -2.0% |
+
+A negative value means improvement.
+
+#### Measured CPU times
+
 | CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
 |-----------|---------|-------------:|-------:|-------:|
 | A4-5000   | x64     |        245.9 |  212.1 |  190.3 |
@@ -84,18 +101,7 @@ In this test only single enigma process runs at the time.
 
 Results are given in seconds.
 
-#### Percent difference to previous version
-| CPU model | bitness | Enigma3 1.05 | v1.1.0 | v1.1.1 |
-|-----------|---------|-------------:|-------:|-------:|
-| A4-5000   | x64     |         Base | -13.7% | -10.3% |
-| A4-5000   | x86     |         Base | -11.9% |  -6.6% |
-| T4300     | x64     |              |   Base |   0.4% |
-| i5-580M   | x64     |         Base | -17.6% |   0.6% |
-| i5-580M   | x86     |         Base | -27.0% |  -1.1% |
-| i7-4810MQ | x64     |              |   Base |   1.3% |
-| i7-6770HQ | x64     |              |   Base |  -2.0% |
 
-A negative value means improvement.
 
 #### Normalized to 1 GHz
 
