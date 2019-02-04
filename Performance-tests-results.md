@@ -3,13 +3,15 @@
 
 | Make  | CPU model | Hz   | uArch    | Core        | #Cores | #Threads | OS      |
 |-------|-----------|------|----------|-------------|-------:|---------:|---------|
-| Intel | i7-6770HQ | 2600 | Skylake  | Skylake-H   |      4 |        8 | Linux   |
-| Intel | i7-4810MQ | 2793 | Haswell  | Haswell     |      4 |        8 | Linux   |
-| Intel | i5-580M   | 2645 | Westmere | Arrandale   | 2      | 4        | Linux & Windows |
 | AMD   | A4-5000   | 1497 | Jaguar   | Kabini      | 4      | 4        | Windows |
-| Intel | T4300     | 2095 | Core     | Penryn-3m   | 2      | 2        | Linux   |
 | Intel | N270      | 1599 | Bonnell  | Dimondville | 1      | 2        | Linux   |
 | Intel | U7600     | 1200 | Core     | Merom       | 2      | 2        | Linux   |
+| Intel | T4300     | 2095 | Core     | Penryn-3m   | 2      | 2        | Linux   |
+| Intel | i5-580M   | 2645 | Westmere | Arrandale   | 2      | 4        | Linux & Windows |
+| Intel | i7-4810MQ | 2793 | Haswell  | Haswell     |      4 |        8 | Linux   |
+| Intel | i7-6770HQ | 2600 | Skylake  | Skylake-H   |      4 |        8 | Linux   |
+
+
 
 For every test processor was configured to use Performance governor (power plan on Windows). Turbo Boost was disabled if applicable.
 
@@ -26,7 +28,8 @@ In this test one enigma process is created for every processor thread. Most impo
 |-----------|:--:|---------|-------------:|-------:|-------:|
 | A4-5000   |  W | x64     |            B | -13.9% | -10.3% |
 | A4-5000   |  W | x86     |            B | -12.0% |  -6.7% |
-| T4300     |  L | x64     |              |   B    |   2.9% |
+| U7600     |  L | x64     |              |      B |   0.3% |
+| T4300     |  L | x64     |              |      B |   2.9% |
 | i5-580M   |  W | x64     |            B | -23.2% |   0.3% |
 | i5-580M   |  W | x86     |            B | -31.1% |  -5.2% |
 | i5-580M   |  L | x64     |              |      B |   1.0% |
@@ -42,6 +45,8 @@ A negative value means improvement.
 | A4-5000   | W  | x64     |        247.4 |  213.0 |  191.0 |
 | A4-5000   | W  | x86     |        251.4 |  221.4 |  206.6 |
 | N270      | L  | x86     |              |        |  628.1 |
+| U7600     | L  | x64     |              |  220.9 |  221.5 |
+| U7600     | L  | x86     |              |        |  212.8 |
 | T4300     | L  | x64     |              |  139.3 |  143.4 |
 | T4300     | L  | x86     |              |        |  146.6 |
 | i5-580M   | W  | x64     |        169.6 |  130.3 |  130.6 |
@@ -62,6 +67,8 @@ Results are given in seconds.
 | Jaguar   | Kabini      | W  | x64     |        370.3 |  318.8 |  286.0 |
 | Jaguar   | Kabini      | W  | x86     |        376.4 |  331.4 |  309.3 |
 | Bonnell  | Dimondville | L  | x86     |              |        | 1004.4 |
+| Core     | Merom       | L  | x64     |              |  265.1 |  265.8 |
+| Core     | Merom       | L  | x86     |              |        |  255.4 |
 | Core     | Penryn-3m   | L  | x64     |              |  291.9 |  300.4 |
 | Core     | Penryn-3m   | L  | x86     |              |        |  307.2 |
 | Westmere | Arrandale   | W  | x64     |        448.7 |  344.5 |  345.5 |
@@ -83,6 +90,7 @@ In this test only single enigma process runs at the time.
 |-----------|:--:|---------|-------------:|-------:|-------:|
 | A4-5000   | W  | x64     |         B    | -13.7% | -10.3% |
 | A4-5000   | W  | x86     |         B    | -11.9% |  -6.6% |
+| U7600     | L  | x64     |              |   B    |   0.3% |
 | T4300     | L  | x64     |              |   B    |   0.4% |
 | i5-580M   | W  | x64     |         B    | -17.6% |   0.6% |
 | i5-580M   | W  | x86     |         B    | -27.0% |  -1.1% |
@@ -99,6 +107,8 @@ A negative value means improvement.
 | A4-5000   | W  | x64     |        245.9 |  212.1 |  190.3 |
 | A4-5000   | W  | x86     |        250.0 |  220.4 |  205.9 |
 | N270      | L  | x86     |              |        |  451.3 |
+| U7600     | L  | x64     |              |  220.4 |  221.0 |
+| U7600     | L  | x86     |              |        |  212.3 |
 | T4300     | L  | x64     |              |  105.9 |  106.3 |
 | T4300     | L  | x86     |              |        |  101.9 |
 | i5-580M   | W  | x64     |         91.9 |   75.7 |   76.2 |
@@ -119,6 +129,8 @@ Results are given in seconds.
 | Jaguar   | Kabini      | W  | x64     |        368.0 |  317.5 |  284.9 |
 | Jaguar   | Kabini      | W  | x86     |        374.3 |  329.9 |  308.3 |
 | Bonnell  | Dimondville | L  | x86     |              |        |  721.6 |
+| Core     | Merom       | L  | x64     |              |  264.4 |  265.2 |
+| Core     | Merom       | L  | x86     |              |        |  254.8 |   
 | Core     | Penryn-3m   | L  | x64     |              |  221.8 |  222.7 |
 | Core     | Penryn-3m   | L  | x86     |              |        |  213.5 |
 | Westmere | Arrandale   | W  | x64     |        242.9 |  200.2 |  201.4 |
