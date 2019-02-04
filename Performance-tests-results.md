@@ -30,8 +30,8 @@ In this test one enigma process is created for every processor thread. Most impo
 | i5-580M   |  W | x64     |            B | -23.2% |   0.3% |
 | i5-580M   |  W | x86     |            B | -31.1% |  -5.2% |
 | i5-580M   |  L | x64     |              |      B |   1.0% |
-| i7-6770HQ |  L | x64     |              |   B    |  -4.4% |
 | i7-4810MQ |  L | x64     |              |   B    |  -2.1% |
+| i7-6770HQ |  L | x64     |              |   B    |  -4.4% |
 
 A negative value means improvement.
 
